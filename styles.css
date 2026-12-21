@@ -1,0 +1,124 @@
+:root {
+  --ink: #1b1b1b;
+  --paper: #fffdf7;
+  --brand: #0b5d4b;
+  --brand-ink: #ffffff;
+  --soft: #e9f3ef;
+  --warn: #7a4b00;
+  --warn-bg: #fff3d6;
+  --line: #cfd8d3;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Bengali", sans-serif;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0);
+}
+
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px; background: var(--brand); color: var(--brand-ink);
+}
+.top h1 { margin: 0; font-size: 1.5rem; }
+.lang select {
+  font-size: 1rem; padding: 8px; min-height: 44px; border-radius: 8px; border: 0;
+}
+
+.tabs {
+  display: flex; gap: 6px; padding: 8px; background: var(--soft); position: sticky; top: 0; z-index: 2;
+  overflow-x: auto;
+}
+.tab {
+  flex: 1 0 auto; min-height: 48px; padding: 8px 12px; border: 2px solid transparent;
+  border-radius: 10px; background: #fff; font-size: 1rem; cursor: pointer; color: var(--ink);
+}
+.tab.active { border-color: var(--brand); font-weight: 700; }
+
+.notice {
+  margin: 10px 16px 0; padding: 10px 12px; border-radius: 8px;
+  background: var(--warn-bg); color: var(--warn); font-size: 0.95rem;
+}
+.notice:empty { display: none; }
+
+main { padding: 12px 16px 24px; max-width: 760px; margin: 0 auto; }
+.view { display: none; }
+.view.active { display: block; }
+
+h2 { font-size: 1.4rem; margin: 8px 0 12px; }
+
+.card {
+  display: flex; align-items: center; gap: 12px; width: 100%;
+  padding: 14px; margin-bottom: 10px; border: 1px solid var(--line); border-radius: 12px;
+  background: #fff; text-align: left; font-size: 1.05rem; cursor: pointer; color: var(--ink);
+  min-height: 64px;
+}
+.card .icon { font-size: 2rem; }
+.card .meta { display: block; font-size: 0.9rem; color: #555; }
+
+.btn {
+  min-height: 52px; padding: 10px 18px; margin: 4px 6px 4px 0; border-radius: 10px;
+  border: 2px solid var(--brand); background: var(--brand); color: var(--brand-ink);
+  font-size: 1.05rem; cursor: pointer;
+}
+.btn.secondary { background: #fff; color: var(--brand); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+ol.steps { padding-left: 1.4em; }
+ol.steps li { margin-bottom: 12px; }
+
+.placeholder {
+  padding: 18px; border: 2px dashed var(--line); border-radius: 12px; color: #555; text-align: center;
+}
+
+.timer {
+  font-size: 4rem; font-variant-numeric: tabular-nums; text-align: center; margin: 12px 0;
+}
+
+.mirror-wrap {
+  position: relative; width: 100%; max-width: 480px; margin: 12px auto; aspect-ratio: 4 / 3;
+  background: #111; border-radius: 12px; overflow: hidden;
+}
+.mirror-wrap video {
+  width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1);
+}
+.mirror-wrap.off video { display: none; }
+
+.check {
+  display: flex; align-items: center; gap: 12px; padding: 12px; margin-bottom: 8px;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff; min-height: 56px;
+}
+.check input { width: 28px; height: 28px; }
+
+.streak { font-size: 1.2rem; font-weight: 700; color: var(--brand); }
+
+.field { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+.field input, .field select { font-size: 1rem; min-height: 44px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); }
+
+.picture-box {
+  height: 110px; border: 2px dashed #888; border-radius: 8px; margin: 8px 0;
+  display: flex; align-items: center; justify-content: center; color: #888; font-size: 0.9rem;
+}
+
+.sheet { border: 1px solid #999; border-radius: 10px; padding: 12px; margin-bottom: 14px; break-inside: avoid; }
+.sheet h3 { margin: 0 0 6px; font-size: 1.2rem; }
+.sheet ol { margin: 0; padding-left: 1.3em; }
+.sheet ol li { margin-bottom: 4px; }
+
+footer { padding: 16px; text-align: center; font-size: 0.85rem; color: #555; }
+
+@media print {
+  .top, .tabs, .notice, footer, .no-print { display: none !important; }
+  body { font-size: 14pt; background: #fff; }
+  main { max-width: none; padding: 0; }
+  .view { display: none !important; }
+  #view-print { display: block !important; }
+}

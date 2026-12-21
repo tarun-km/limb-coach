@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LimbCoach</title>
+  <meta name="description" content="Offline training and home-practice coach for upper-limb prosthesis and one-handed technique users.">
+  <meta name="theme-color" content="#0b5d4b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>LimbCoach</h1>
+    <label class="lang">
+      <span class="sr-only">Language</span>
+      <select id="lang"></select>
+    </label>
+  </header>
+
+  <nav class="tabs" aria-label="Main">
+    <button data-view="lessons" class="tab active">Lessons</button>
+    <button data-view="mirror" class="tab">Mirror</button>
+    <button data-view="today" class="tab">Today</button>
+    <button data-view="print" class="tab">Print</button>
+  </nav>
+
+  <div class="notice" role="note" id="draft-notice"></div>
+
+  <main>
+    <section id="view-lessons" class="view active"></section>
+    <section id="view-lesson" class="view"></section>
+    <section id="view-mirror" class="view"></section>
+    <section id="view-today" class="view"></section>
+    <section id="view-print" class="view"></section>
+  </main>
+
+  <footer>
+    <p>Free and open source (MIT). Works offline after the first load. Not a medical device. Follow your clinic's advice first.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

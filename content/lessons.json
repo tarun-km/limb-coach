@@ -1,0 +1,167 @@
+{
+  "status": "DRAFT - not yet reviewed by a clinician. Do not use with patients until signed off by an OT.",
+  "languages": {
+    "en": { "name": "English", "ready": true },
+    "mr": { "name": "मराठी", "ready": true },
+    "hi": { "name": "हिंदी", "ready": true },
+    "ta": { "name": "தமிழ்", "ready": false },
+    "bn": { "name": "বাংলা", "ready": false }
+  },
+  "lessons": [
+    {
+      "id": "dressing",
+      "icon": "👕",
+      "duration_seconds": 60,
+      "video": null,
+      "title": {
+        "en": "Put on a shirt",
+        "mr": "शर्ट घालणे",
+        "hi": "शर्ट पहनना"
+      },
+      "steps": {
+        "en": [
+          "Lay the shirt flat on a table with the collar toward you.",
+          "Put the affected arm into its sleeve first.",
+          "Let the shirt slide over the shoulder.",
+          "Put the other arm in the other sleeve.",
+          "Pull the shirt down at the back and fasten the buttons from the top."
+        ],
+        "mr": [
+          "शर्ट टेबलावर सपाट ठेवा, कॉलर तुमच्या दिशेने.",
+          "आधी बाधित हाताची बाही घाला.",
+          "शर्ट खांद्यावरून सरकू द्या.",
+          "दुसरा हात दुसऱ्या बाहीत घाला.",
+          "मागे शर्ट खाली ओढा आणि वरून बटणे लावा."
+        ],
+        "hi": [
+          "शर्ट मेज़ पर सपाट रखें, कॉलर आपकी ओर।",
+          "पहले प्रभावित हाथ की आस्तीन में डालें।",
+          "शर्ट को कंधे पर सरकने दें।",
+          "दूसरा हाथ दूसरी आस्तीन में डालें।",
+          "पीछे से शर्ट नीचे खींचें और ऊपर से बटन लगाएँ।"
+        ]
+      }
+    },
+    {
+      "id": "eating",
+      "icon": "🥄",
+      "duration_seconds": 60,
+      "video": null,
+      "title": {
+        "en": "Eating with a spoon",
+        "mr": "चमच्याने जेवण",
+        "hi": "चम्मच से खाना"
+      },
+      "steps": {
+        "en": [
+          "Sit upright with the plate close to your body.",
+          "Hold the spoon in your main hand. Keep the plate still with the other hand or on a non-slip mat.",
+          "Scoop from the side of the plate, toward you.",
+          "Bring the spoon to your mouth. Do not bend toward the spoon."
+        ],
+        "mr": [
+          "ताठ बसा, ताट शरीराजवळ ठेवा.",
+          "चमचा मुख्य हातात धरा; ताट दुसऱ्या हाताने किंवा नॉन-स्लिप मॅटवर स्थिर ठेवा.",
+          "ताटाच्या कडेने तुमच्या दिशेने चमचा भरा.",
+          "चमचा तोंडाकडे न्या; तोंड चमच्याकडे वाकवू नका."
+        ],
+        "hi": [
+          "सीधे बैठें, थाली शरीर के पास रखें।",
+          "चम्मच प्रमुख हाथ में पकड़ें; थाली को दूसरे हाथ से या नॉन-स्लिप मैट पर स्थिर रखें।",
+          "थाली के किनारे से अपनी ओर चम्मच भरें।",
+          "चम्मच मुँह की ओर लाएँ; मुँह चम्मच की ओर न झुकाएँ।"
+        ]
+      }
+    },
+    {
+      "id": "wash",
+      "icon": "🧼",
+      "duration_seconds": 60,
+      "video": null,
+      "title": {
+        "en": "Washing face and hands with one hand",
+        "mr": "एका हाताने चेहरा व हात धुणे",
+        "hi": "एक हाथ से चेहरा और हाथ धोना"
+      },
+      "steps": {
+        "en": [
+          "Fill a container with water before you sit down.",
+          "Keep the soap in a holder or wrap it in a cloth so it does not slip.",
+          "Wash the face with the palm of your good hand.",
+          "Rinse the hand under running water, then dry it with a towel held against your knee or the table edge."
+        ],
+        "mr": [
+          "बसण्यापूर्वी भांड्यात पाणी घ्या.",
+          "साबण होल्डरमध्ये किंवा कापडात गुंडाळून ठेवा, म्हणजे तो निसटणार नाही.",
+          "निरोगी हाताच्या तळव्याने चेहरा धुवा.",
+          "हात वाहत्या पाण्याखाली धुवा, मग गुडघ्यावर किंवा टेबलाच्या कडेला टॉवेल धरून कोरडे करा."
+        ],
+        "hi": [
+          "बैठने से पहले बर्तन में पानी ले लें।",
+          "साबुन होल्डर में या कपड़े में लपेटकर रखें ताकि फिसले नहीं।",
+          "स्वस्थ हाथ की हथेली से चेहरा धोएँ।",
+          "हाथ बहते पानी में धोएँ, फिर घुटने या मेज़ के किनारे पर तौलिया रखकर सुखाएँ।"
+        ]
+      }
+    },
+    {
+      "id": "device_care",
+      "icon": "🔧",
+      "duration_seconds": 60,
+      "video": null,
+      "title": {
+        "en": "Cleaning and checking your device",
+        "mr": "उपकरण स्वच्छ करणे व तपासणे",
+        "hi": "उपकरण की सफ़ाई और जाँच"
+      },
+      "steps": {
+        "en": [
+          "Take the device off and place it on a clean towel.",
+          "Wipe the socket and liner with a dry cloth. Use only water and mild soap if your clinic advises it.",
+          "Check straps, screws and cables for wear or looseness.",
+          "If anything is cracked, loose or painful, stop using the device and see your clinic."
+        ],
+        "mr": [
+          "उपकरण काढा आणि स्वच्छ टॉवेलवर ठेवा.",
+          "सॉकेट आणि लायनर कोरड्या कापडाने पुसा; क्लिनिकने सांगितल्यास फक्त पाणी व सौम्य साबण वापरा.",
+          "पट्टे, स्क्रू आणि केबल झिजले आहेत का किंवा सैल आहेत का ते तपासा.",
+          "काही तडे गेले, सैल झाले किंवा दुखले तर वापर थांबवा आणि क्लिनिकला भेटा."
+        ],
+        "hi": [
+          "उपकरण उतारें और साफ़ तौलिये पर रखें।",
+          "सॉकेट और लाइनर को सूखे कपड़े से पोंछें; क्लिनिक की सलाह हो तो केवल पानी और हल्का साबुन लें।",
+          "पट्टियाँ, स्क्रू और केबल घिसे या ढीले तो नहीं, यह जाँचें।",
+          "कुछ भी टूटा, ढीला या दर्दभरा लगे तो उपयोग बंद करें और क्लिनिक जाएँ।"
+        ]
+      }
+    }
+  ],
+  "mirror_therapy": {
+    "title": {
+      "en": "Mirror practice",
+      "mr": "आरशासमोर सराव",
+      "hi": "दर्पण अभ्यास"
+    },
+    "steps": {
+      "en": [
+        "Place the mirror box or a mirror upright on a table, in the middle of your body.",
+        "Rest your affected arm on the table, out of the mirror's view.",
+        "Move your unaffected hand slowly while you watch its reflection in the mirror.",
+        "Imagine the reflection is your affected hand moving. Stop when the timer ends."
+      ],
+      "mr": [
+        "आरसा किंवा मिरर बॉक्स टेबलावर उभा, शरीराच्या मध्यभागी ठेवा.",
+        "बाधित हात टेबलावर ठेवा, आरशात दिसणार नाही असा.",
+        "निरोगी हात हळू हलवा आणि आरशातील प्रतिबिंब पहा.",
+        "प्रतिबिंब तुमचा बाधित हात हलतोय अशी कल्पना करा. टायमर संपला की थांबा."
+      ],
+      "hi": [
+        "दर्पण या मिरर बॉक्स को मेज़ पर शरीर के बीच में खड़ा रखें।",
+        "प्रभावित हाथ मेज़ पर रखें, जो दर्पण में न दिखे।",
+        "स्वस्थ हाथ धीरे चलाएँ और दर्पण में उसका प्रतिबिंब देखें।",
+        "कल्पना करें कि प्रतिबिंब आपका प्रभावित हाथ है। टाइमर खत्म होने पर रुक जाएँ।"
+      ]
+    },
+    "default_minutes": 5
+  }
+}
