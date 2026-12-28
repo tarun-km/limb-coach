@@ -1,0 +1,13 @@
+{
+  "name": "limb-coach",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Offline picture lessons and home practice for people who have lost part of an arm.",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test tests/core.test.js",
+    "test:browser": "node --experimental-websocket tests/browser.js",
+    "screenshots": "node --experimental-websocket tests/browser.js --screenshots"
+  }
+}
