@@ -1,12 +1,12 @@
 {
   "name": "LimbCoach",
   "short_name": "LimbCoach",
-  "description": "Offline training and home-practice coach for upper-limb prosthesis and one-handed technique users.",
+  "description": "Offline picture lessons and home practice for people who have lost part of an arm.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fffdf7",
-  "theme_color": "#0b5d4b",
+  "background_color": "#f3f2ea",
+  "theme_color": "#f3f2ea",
   "icons": [
     { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ]
