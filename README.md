@@ -4,7 +4,87 @@
 
 Part of the **[Open-Source Arena](https://github.com/tarun-km/opensource-arena)**: free, open-source tools that help disabled people live independently. Read [why this exists](ABOUT.md).
 
-Status: **Build**: a real gap remains, and this project designs and builds the answer.
+Status: **MVP, not yet tested with users.** It runs, but no clinician, native-speaking translator or disabled user has
+checked it. All lesson text and translations are drafts.
+
+| Today | Lesson, right arm affected | Same lesson, Marathi, left arm affected | Mirror practice |
+|---|---|---|---|
+| ![Today screen with a progress ring and four practice items](docs/screenshots/03-today.png) | ![Lesson step with a drawn picture of a hook holding a sponge](docs/screenshots/05-lesson.png) | ![The same step in Marathi with picture and buttons flipped](docs/screenshots/06-lesson-marathi-left.png) | ![Mirror practice session showing two hands and a timer](docs/screenshots/09-mirror-session.png) |
+
+## Run the MVP
+
+You need [Node.js](https://nodejs.org) 20 or newer. There is nothing to install.
+
+```sh
+git clone -b mvp-v1 https://github.com/tarun-km/limb-coach.git
+cd limb-coach
+npm start
+```
+
+Open <http://localhost:8080>. For made-up demo data, open <http://localhost:8080/?demo=1>.
+You can also double-click `index.html`. Lessons work that way too, but offline saving on a phone needs a web address.
+
+```sh
+npm test               # logic, translations, pictures
+npm run test:browser   # real screens in Chrome or Edge
+npm run screenshots    # the same, and rewrites docs/screenshots
+```
+
+To use it on a phone, put the folder on any HTTPS web host. The camera and offline mode need HTTPS or localhost.
+
+## What works, what is mock, what is not built
+
+**Works**
+
+- Setup by pictures: language, affected arm, artificial arm or not
+- 9 lessons with 42 moving pictures: shirt, eating, bathing, opening a bottle, putting on the device, using the hook,
+  using it as a helper, skin care, device care
+- Pictures flip to your affected side, and the main button moves to your working hand
+- "Could you do it?" after each lesson, and a daily plan that repeats what is still hard
+- Mirror practice: asks if the clinic agreed, then reflects your good hand on camera so you see two, or shows drawn hands
+- Practice locks again if you feel worse, and points to "When to get help"
+- Printable A4 picture sheet, and a lesson as one picture to send on WhatsApp
+- Daily reminder as a file for the phone's calendar
+- English, Marathi, Hindi, Tamil and Bengali, with three text sizes
+- Works offline after the first visit. The app is about 140 KB. No account, and nothing is sent anywhere
+
+**Mock or draft**
+
+- Demo data is an invented person. It never mixes with real practice
+- Lesson text, warning signs and mirror steps are drafts awaiting a clinician: see [docs/REVIEW.md](docs/REVIEW.md)
+- Marathi, Hindi, Tamil and Bengali are machine-assisted drafts
+- Drawn pictures stand in for the real videos planned for version 1
+
+**Not built yet**
+
+- Filmed videos and recorded human voice. Reading aloud uses the phone's own voice, and many phones have none for Marathi
+- Above-elbow devices, powered hands, children, people missing both hands
+- An Android app for the Play Store
+
+**Not tested**
+
+- Real phones, real cameras, screen readers, or how it sounds
+- Whether any of this helps anyone. No user testing has been done
+
+## More screens
+
+| Language | Which arm (Marathi) | Learn | Could you do it? | Before mirror practice |
+|---|---|---|---|---|
+| ![Language choice](docs/screenshots/01-language.png) | ![Choosing the affected arm by picture](docs/screenshots/02-side-marathi.png) | ![Lesson list with pictures](docs/screenshots/04-learn.png) | ![Three large answer buttons](docs/screenshots/07-could-you-do-it.png) | ![Session length and safety note](docs/screenshots/08-mirror.png) |
+
+| When to get help (Hindi) | Settings, large text (Tamil) | Today (Bengali) | Shared picture (Hindi) | Printable sheet (Marathi) |
+|---|---|---|---|---|
+| ![Warning signs](docs/screenshots/10-get-help.png) | ![Settings](docs/screenshots/11-settings-large-tamil.png) | ![Today screen](docs/screenshots/12-today-bengali.png) | ![Bathing lesson as one tall picture](docs/screenshots/shared-lesson-hindi.png) | ![Picture sheet page](docs/screenshots/13-picture-sheet.png) |
+
+The look follows RonDesignLab's [Veri health app case study](https://rondesignlab.com/cases/veri-healthcare-cgm-tracker-app):
+warm white, near-black and lime, large rounded cards and a ring dial. All pictures and icons here are our own.
+
+## How it is built
+
+Plain HTML, CSS and JavaScript, with no packages. `strings.js` holds every word in all languages, `core.js` the logic,
+`art.js` the pictures, `app.js` the screens and `sw.js` the offline cache. Raise the cache number in `sw.js` when you
+change any of them. The thinking behind it is in [the problem](docs/mvp/01-problem.md),
+[what exists](docs/mvp/02-landscape.md) and [the solution](docs/mvp/03-solution.md).
 
 ## At a glance
 
@@ -119,7 +199,7 @@ Everyone is welcome: fork this repo, create your own branch, and send a pull req
 
 ## Disclaimer
 
-This project is at the research and design stage. The problem statements were researched with AI-assisted web research; unsourced entries and verdicts about existing tools are researcher judgement and may be wrong. It is not a medical device or an emergency service, and nothing here should be relied on for health or safety until it has been tested with real users and qualified professionals. Product names mentioned belong to their owners. Full disclaimer: [ABOUT.md](ABOUT.md#disclaimer-these-projects-belong-to-everyone).
+This project is an early MVP that has not been tested with users. The problem statements were researched with AI-assisted web research; unsourced entries and verdicts about existing tools are researcher judgement and may be wrong. It is not a medical device or an emergency service, and nothing here should be relied on for health or safety until it has been tested with real users and qualified professionals. Product names mentioned belong to their owners. Full disclaimer: [ABOUT.md](ABOUT.md#disclaimer-these-projects-belong-to-everyone).
 
 ## Licence
 
